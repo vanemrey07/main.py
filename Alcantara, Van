@@ -1,0 +1,13 @@
+first_name = input("Enter your first name: ")
+last_name = input("Enter your last name: ")
+age = input("Enter your age: ")
+weight = float(input("Enter your weight (kg): "))
+height_input = input("Enter your height (m): ").lower()  
+height = float(''.join(filter(str.isdigit, height_input))) / 100  # 
+bmi = weight / (height ** 2)
+
+
+print("\n\nHello, " + first_name + " " + last_name)
+print("Your age is: " + age) 
+
+
